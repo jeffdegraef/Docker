@@ -77,7 +77,7 @@
     "fs-extra": "1.0.0",
     "fs.notify": "0.0.4",
     "hash-sum": "1.0.2",
-    "i18next": "1.10.6",
+    "i18next": "26.3.4",
     "is-utf8": "0.2.1",
     "js-yaml": "3.8.4",
     "json-stringify-safe": "5.0.1",
