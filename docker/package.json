@@ -79,7 +79,7 @@
     "hash-sum": "1.0.2",
     "i18next": "1.10.6",
     "is-utf8": "0.2.1",
-    "js-yaml": "3.8.4",
+    "js-yaml": "3.15.2",
     "json-stringify-safe": "5.0.1",
     "jsonata": "1.2.6",
     "media-typer": "0.3.0",
