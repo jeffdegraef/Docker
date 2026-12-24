@@ -124,7 +124,7 @@
     "sentiment": "2.1.0",
     "uglify-js": "3.0.20",
     "when": "3.7.8",
-    "ws": "1.1.1",
+    "ws": "5.2.8",
     "xml2js": "0.4.17"
   },
   "description": "A visual tool for wiring the Internet of Things",
